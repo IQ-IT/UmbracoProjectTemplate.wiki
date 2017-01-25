@@ -13,4 +13,4 @@ document types and associated templates, a cs-file with some @Html helper extens
 - [Property types](PropertyTypes)
 - [Document types](DocumentTypes)
 - [Templates](Templates)
-- [HtmlHelper functions](HtmlHelper)
+- [HtmlHelper functions](HtmlHelpers)
