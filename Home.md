@@ -10,7 +10,7 @@ document types and associated templates, a cs-file with some @Html helper extens
 
 ## Read about the features of the package here
 
-- (Property types)[PropertyTypes.md]
-- (Document types)[DocumentTyhpes.md]
-- (Templates)[Templates.md]
-- (HtmlHelper functions)[HtmlHelper.md]
+- [Property types](PropertyTypes.md)
+- [Document types](DocumentTyhpes.md)
+- [Templates](Templates.md)
+- [HtmlHelper functions](HtmlHelper.md)
